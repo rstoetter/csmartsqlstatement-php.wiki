@@ -2,12 +2,20 @@
 
 ## namespace
 
-- The namespace of the class cTextParser is **rstoetter\\cSmartSqlStatement**.
+- The namespace of the class cSmartSqlStatement is **rstoetter\\cSmartSqlStatement**.
 
 ## overview
 
+### class users' API reference ( all public components )
+
 - The library consists of
-  - The class **[cSmartSqlStatement](rstoetter-cSmartSqlStatement-cSmartSqlStatement)** to manage SQL Statements
+  - The class **[cSmartSqlStatement](pub-rstoetter-cSmartSqlStatement--index.md )** to manage SQL Statements
+
+
+### developers' API reference
+
+- The library consists of
+  - The class **[cSmartSqlStatement](dev-rstoetter-cSmartSqlStatement--index.md )** to manage SQL Statements
 
 _____
 
